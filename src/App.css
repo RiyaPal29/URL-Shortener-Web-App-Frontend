@@ -1,0 +1,44 @@
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 2rem;
+  background: #fffcfcb7;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px #0001;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.shorten-form {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.shorten-form input {
+  flex: 1;
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+.shorten-form button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+}
+.url-list {
+  list-style: none;
+  padding: 0;
+}
+.url-item {
+  background: #fff;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px #0001;
+}
+.url-item div {
+  margin-bottom: 0.5rem;
+}
+.url-item a {
+  color: #0585f5;
+  word-break: break-all;
+}
